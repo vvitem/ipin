@@ -1,0 +1,23 @@
+{
+  "name": "ipin",
+  "version": "0.1.0",
+  "description": "Pin the current IPv4 address as a static LAN IP on Windows, macOS, and Linux.",
+  "bin": {
+    "ipin": "./ipin.js"
+  },
+  "main": "ipin.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ipin.js",
+    "status": "node ipin.js status",
+    "list": "node ipin.js list"
+  },
+  "files": [
+    "ipin.js",
+    "ipin.cmd",
+    "README.md"
+  ],
+  "license": "MIT"
+}
